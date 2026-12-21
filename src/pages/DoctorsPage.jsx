@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import api from "../services/api";
 import DoctorCard from "../components/DoctorCard";
@@ -86,8 +85,10 @@ function DoctorsPage() {
           </p>
         </div>
 
+        {/* Search and specialty filters */}
         <div className="search-filters">
 
+          {/* Search input */}
           <div className="search-box">
             <Search size={20} />
 
@@ -99,6 +100,7 @@ function DoctorsPage() {
             />
           </div>
 
+          {/* Specialty dropdown */}
           <select
             value={specialty}
             onChange={(e) => setSpecialty(e.target.value)}
