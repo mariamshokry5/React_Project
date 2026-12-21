@@ -88,3 +88,20 @@ POST       /appointments       Create appointment
 PUT        /appointments/:id   Update appointment
 
 DELETE     /appointments/:id   Delete appointment
+
+## Screenshots
+
+### Home / Doctors
+![Doctors page](screenshots/home.png)
+
+### Doctor Card
+![Doctor card](screenshots/doctor_page.png)
+
+### Booking
+![Book appointment](screenshots/booking_page.png)
+
+### Appointments
+![My appointmenets](screenshots/appointments_page.png)
+
+### Profile
+![Profile page](screenshots/profile_page.png)
