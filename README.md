@@ -64,6 +64,9 @@ Install dependencies:
 Start JSON Server:
 - npm run server
 
+The API will be available at:
+- http://localhost:3000
+
 Start React in another terminal:
 - npm run dev
 
