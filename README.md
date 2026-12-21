@@ -1,16 +1,86 @@
-# React + Vite
+## Project Title
+Medicare : Medical Appointment & Booking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+- Description
+MediCare is a React-based medical appointment booking application that allows patients to explore doctors, search for medical specialists, book appointments, and manage their existing appointments. The application provides a responsive interface and uses JSON Server as a simulated REST API.
 
-Currently, two official plugins are available:
+## Features Implemented
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Doctors
+- Browse available doctors.
+- View doctor details.
+- Search doctors by name.
+- Filter doctors by specialty.
+- Add and remove favorite doctors.
 
-## React Compiler
+Appointments
+- Book medical appointments.
+- View all appointments.
+- Update/Reschedule existing appointments.
+- Cancel appointments.
+- Validate appointment forms.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+User Profile
+- View personal information.
+- Edit personal information.
+- View favorite doctors.
+- Remove doctors from favorites.
 
-## Expanding the Oxlint configuration
+Additional Features
+- Responsive design.
+- Loading states.
+- Error states.
+- Empty states.
+- Custom 404 page.
+- Form validation.
+- Global state management.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- React Router DOM
+- Axios
+- Zustand
+- React Hook Form
+- JSON Server
+- Lucide React
+- CSS
+
+## Installation
+
+Clone the repository:
+- git clone https://github.com/mariamshokry5/React_Project.git
+
+Navigate to the project directory:
+- cd React_Project
+
+Install dependencies:
+- npm install
+
+## Running the Application
+
+Start JSON Server:
+- npm run server
+
+Start React in another terminal:
+- npm run dev
+
+Open the local URL provided by Vite.
+
+## API Endpoints
+
+Method     Endpoint            Description
+
+GET        /doctors            Get all doctors
+
+GET        /doctors/:id        Get one doctor
+
+GET        /appointments       Get all appointments
+
+POST       /appointments       Create appointment
+
+PUT        /appointments/:id   Update appointment
+
+DELETE     /appointments/:id   Delete appointment
