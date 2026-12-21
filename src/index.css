@@ -1003,3 +1003,11 @@ textarea {
   min-width: 0;
   max-width: 260px;
 }
+
+.doctor-image[src*="1594824476967"] {
+  object-position: center 15%;
+}
+
+.doctor-image[src*="1622253692010"] {
+  object-position: center 15%;
+}
