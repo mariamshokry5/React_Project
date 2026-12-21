@@ -8,7 +8,11 @@
       "rating": 4.9,
       "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500",
       "description": "Experienced cardiologist specializing in cardiovascular diseases and heart health.",
-      "availableDays": ["Sunday", "Tuesday", "Thursday"]
+      "availableDays": [
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ]
     },
     {
       "id": "2",
@@ -18,7 +22,11 @@
       "rating": 4.8,
       "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500",
       "description": "Professional dermatologist specializing in skin conditions and skincare treatments.",
-      "availableDays": ["Monday", "Wednesday", "Saturday"]
+      "availableDays": [
+        "Monday",
+        "Wednesday",
+        "Saturday"
+      ]
     },
     {
       "id": "3",
@@ -28,7 +36,11 @@
       "rating": 4.9,
       "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500",
       "description": "Pediatric specialist dedicated to children's health and development.",
-      "availableDays": ["Sunday", "Monday", "Wednesday"]
+      "availableDays": [
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ]
     },
     {
       "id": "4",
@@ -38,7 +50,11 @@
       "rating": 4.7,
       "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500",
       "description": "Neurologist experienced in treating nervous system disorders and neurological conditions.",
-      "availableDays": ["Tuesday", "Wednesday", "Thursday"]
+      "availableDays": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
     },
     {
       "id": "5",
@@ -48,7 +64,11 @@
       "rating": 4.8,
       "image": "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=500",
       "description": "Dentist specializing in dental care, oral health, and preventive treatments.",
-      "availableDays": ["Sunday", "Monday", "Saturday"]
+      "availableDays": [
+        "Sunday",
+        "Monday",
+        "Saturday"
+      ]
     },
     {
       "id": "6",
@@ -58,7 +78,11 @@
       "rating": 4.9,
       "image": "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?w=500",
       "description": "Orthopedic specialist focusing on bones, joints, and musculoskeletal conditions.",
-      "availableDays": ["Monday", "Tuesday", "Thursday"]
+      "availableDays": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
     }
   ],
   "appointments": []
