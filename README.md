@@ -70,7 +70,8 @@ The API will be available at:
 Start React in another terminal:
 - npm run dev
 
-Open the local URL provided by Vite.
+Public deployment URL from Vercel:
+- https://reactprojectmedicare.vercel.app/
 
 ## API Endpoints
 
